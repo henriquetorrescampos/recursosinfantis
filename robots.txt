@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://recursosterapeuticos.com.br/sitemap.xml
+Sitemap: https://recursosinfantis.com.br/sitemap.xml
