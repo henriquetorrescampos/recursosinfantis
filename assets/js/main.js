@@ -7,13 +7,11 @@ const CONFIG = {
 
   precoDe: 'R$ 157,00',        // valor "de" (riscado)
   preco: 'R$ 67,90',          // valor final
-  parcelas: 'ou até 6x de R$ 12,53 no cartão',
 };
 
 /* ---------- Aplica a configuração ---------- */
 document.querySelectorAll('[data-preco]').forEach(el => (el.textContent = CONFIG.preco));
 document.querySelectorAll('[data-preco-de]').forEach(el => (el.textContent = CONFIG.precoDe));
-document.querySelectorAll('[data-parcelas]').forEach(el => (el.textContent = CONFIG.parcelas));
 document.querySelectorAll('[data-checkout]').forEach(el => (el.href = CONFIG.checkoutUrl));
 document.querySelectorAll('[data-year]').forEach(el => (el.textContent = new Date().getFullYear()));
 
