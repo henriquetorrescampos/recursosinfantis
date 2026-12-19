@@ -3,7 +3,7 @@
    ========================================================= */
 const CONFIG = {
   // Link do checkout (Kiwify, Hotmart, Eduzz, Cakto etc.)
-  checkoutUrl: 'https://pay.monetizze.com.br/KKF472927',
+  checkoutUrl: 'https://pay.monetizze.com.br/KFY478976',
 
   precoDe: 'R$ 157,00',        // valor "de" (riscado)
   preco: 'R$ 67,90',          // valor final
