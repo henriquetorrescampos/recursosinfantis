@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://recursosterapeuticos.com.br/sitemap.xml
