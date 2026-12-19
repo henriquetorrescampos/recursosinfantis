@@ -1127,17 +1127,55 @@
         padding: 84px 22px 26px;
         text-align: left;
       }
+      /* Lista do combo: pensada para o celular (base) e ampliada no desktop */
+      .combo__group {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-family: "Poppins", var(--font-body);
+        font-weight: 700;
+        font-size: 13px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #fff2a8;
+        margin: 0 0 10px;
+      }
+      .combo__group::after {
+        content: "";
+        flex: 1;
+        height: 2px;
+        background: rgba(255, 255, 255, 0.3);
+      }
       .combo__list {
         list-style: none;
         display: grid;
-        gap: 14px;
-        margin: 0 0 24px;
+        gap: 9px;
+        margin: 0 0 22px;
         padding: 0;
       }
       .combo__list li {
+        position: relative;
+        padding-left: 30px;
         font-family: "Poppins", var(--font-body);
-        font-size: 17px;
-        line-height: 1.35;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 1.3;
+      }
+      .combo__list li::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 21px;
+        height: 21px;
+        border-radius: 6px;
+        background: #3ebd58;
+        box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.18);
+        color: #fff;
+        font-size: 14px;
+        line-height: 21px;
+        text-align: center;
+        text-shadow: none;
       }
       .combo__price {
         text-align: center;
@@ -1276,8 +1314,11 @@
         .combo__panel {
           padding: 96px 44px 32px;
         }
+        .combo__list {
+          gap: 11px;
+        }
         .combo__list li {
-          font-size: 20px;
+          font-size: 19px;
         }
         .combo__value {
           font-size: 68px;
@@ -2109,38 +2150,60 @@
               🧠 SUPER COMBO <strong>Lapidando Emoções</strong>
             </h2>
 
+            <p class="combo__count">
+              19 Recursos <span class="combo__plus">+</span> 7 Bônus
+            </p>
+
             <div class="combo__media">
               <img
-                width="1400"
-                height="933"
-                src="assets/img/super-combo-600.webp"
+                width="1000"
+                height="1000"
+                src="assets/img/combo-colagem-480.webp"
                 srcset="
-                  assets/img/super-combo-480.webp   480w,
-                  assets/img/super-combo-600.webp   600w,
-                  assets/img/super-combo-720.webp   720w,
-                  assets/img/super-combo-1000.webp 1000w,
-                  assets/img/super-combo.webp      1400w
+                  assets/img/combo-colagem-480.webp   480w,
+                  assets/img/combo-colagem-720.webp   720w,
+                  assets/img/combo-colagem-1000.webp 1000w
                 "
                 sizes="(min-width: 721px) 612px, calc(100vw - 48px)"
-                alt="Todos os recursos do Super Combo Lapidando Emoções e o bônus de atividades para colorir"
+                alt="Colagem com as capas e páginas dos 26 materiais do Super Combo"
                 loading="lazy"
+                decoding="async"
               />
             </div>
 
             <div class="combo__panel">
+              <p class="combo__group">Recursos</p>
               <ul class="combo__list">
-                <li>✅ Jogo das Expressões</li>
-                <li>✅ Tapa Certo das Emoções</li>
-                <li>✅ Semáforo das Emoções</li>
-                <li>✅ Termômetro Emocional</li>
-                <li>✅ Eu Já, Eu Nunca: Descobrindo Meu Mundo</li>
-                <li>✅ Meu Mundinho da Higiene (Masculino)</li>
-                <li>✅ Meu Mundinho da Higiene (Feminino)</li>
-                <li>✅ 12 Atividades de Velcro de Rotina</li>
-                <li>
-                  ✅ <strong>BÔNUS:</strong> + de 100 Atividades para Colorir
-                </li>
-                <li>✅ Atividades de Pontilhado</li>
+                <li>Jogo das Expressões</li>
+                <li>Semáforo das Emoções</li>
+                <li>Tapa Certo das Emoções</li>
+                <li>Termômetro Emocional</li>
+                <li>Eu Já, Eu Nunca (50 cards)</li>
+                <li>Mundinho da Higiene (Feminino)</li>
+                <li>Mundinho da Higiene (Masculino)</li>
+                <li>Ensinando a Escovar os Dentes</li>
+                <li>Vamos Escovar os Dentinhos</li>
+                <li>Contornar os Itens de Higiene</li>
+                <li>Massinha: Atividades de AVD</li>
+                <li>Modelando Frutas com Massinha</li>
+                <li>Modelagem dos Números</li>
+                <li>Peças para Recortar</li>
+                <li>Cada Forma no Seu Lugar</li>
+                <li>Vamos Contornar as Palavrinhas</li>
+                <li>Contornar Palavras + Colorir</li>
+                <li>Ache as Diferenças e o Intruso</li>
+                <li>O Que a Criança Está Fazendo?</li>
+              </ul>
+
+              <p class="combo__group">Bônus</p>
+              <ul class="combo__list">
+                <li>Livro Minhas Emoções</li>
+                <li>Livro Detetives das Emoções</li>
+                <li>Meu Livrinho das Emoções</li>
+                <li>Meu Caderno das Vogais</li>
+                <li>Meu Caderno dos Números 1 a 20</li>
+                <li>Livro Contornar as Palavras</li>
+                <li>Livro Brincando com a Mente</li>
               </ul>
 
               <div class="combo__price">
